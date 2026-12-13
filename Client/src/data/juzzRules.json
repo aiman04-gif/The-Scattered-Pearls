@@ -1,0 +1,641 @@
+{
+  "1": [
+    {
+      "juz": 1,
+      "surahNumber": 1,
+      "surahName": "Al-Faatiha",
+      "verseKey": "1:6",
+      "ruleCategory": "Hamza tul Wasl (همزة الوصل)",
+      "affectedWord": "ٱهْدِنَا",
+      "ruleTitle": "Hamza tul Wasl",
+      "explanation": "ًThe hamza tul wasl will have a Kasrah here"
+    },
+    {
+      "juz": 1,
+      "surahNumber": 1,
+      "surahName": "Al-Faatiha",
+      "verseKey": "1:7",
+      "ruleCategory": "Mad e Lazim (مد لازم)",
+      "affectedWord": "ٱلضَّآلِّينَ",
+      "ruleTitle": "Mad e Lazim Kalmi",
+      "explanation": "ً6 complete counts with Shaddah timing on لِّ"
+    },
+    
+    {
+      "juz": 1,
+      "surahNumber": 2,
+      "surahName": "Al-Baqarah",      
+      "ruleCategory": "Mad e Lazim (مد لازم)",
+      "verseKey": "2:1",
+      "affectedWord": "الٓمٓ",
+      "ruleTitle": "Mad e Lazim Harfi",
+      "explanation": "6 counts لٓ + Idhghaam e Shafawi + 6 counts مٓ"
+    },
+    {
+      "juz": 1,
+      "surahNumber": 2,
+      "surahName": "Al-Baqarah",
+      "verseKey": "2:2",
+      "ruleCategory": "Muaanqah (معانقه)",
+      "affectedWord": " لَا رَيْبَ ۛ فِيهِ ۛ ",
+      "ruleTitle": "Muaanqah",
+      "explanation": "Stop at any one of two. Or Dont stop at any of two."
+    },
+    {
+      "juz": 1,
+      "surahNumber": 2,
+      "surahName": "Al-Baqarah",
+      "verseKey": "2:36",
+      "affectedWord": "لِبَعْضٍ عَدُوٌّ ۖ وَلَكُمْ",
+      "ruleTitle": "Two Waws when stopping",
+      "explanation": "While stopping, the tanween changes into a sakin waw, creating two waws."
+    },
+    {
+      "juz": 1,
+      "surahNumber": 2,
+      "surahName": "Al-Baqarah",
+      "verseKey": "2:43",
+      "ruleCategory": "Alif Sagheerah (الف صغيرة)",
+      "affectedWord": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ",
+      "ruleTitle": "Position of Alif Sagheerah",
+      "explanation": "In both words ٱلصَّلَوٰةَ and ٱلزَّكَوٰةَ the alif Sagheerah has a Fatha before it. Do not read it as الصَّلَوَاةَ and الزَّكَوَاةَ"
+    },
+    {
+      "juz": 1,
+      "surahNumber": 2,
+      "surahName": "Al-Baqarah",
+      "verseKey": "2:72",
+      "ruleCategory": "Saakin Hamza (ءْ)",
+      "affectedWord": "فَٱدَّٰرَْٰٔتُمْ",
+      "ruleTitle": "Hamza Sakinah on top of ALif Sagheerah",
+      "explanation": "The Hamza Sakinah is on top of Alif Sagheerah and this happens only once in the Quran. Do read it as Sukoon on Hamzah."
+    }
+  ],
+  "2": [
+    {
+      "juz": 2,
+      "surahNumber": 2,
+      "surahName": "Al-Baqarah",
+      "verseKey": "2:238",
+      "ruleCategory": "Alif Sagheerah",
+      "affectedWord": "ٱلصَّلَوَٰتِ وَٱلصَّلَوٰةِ",
+      "ruleTitle": "Position of Alif Sagheerah",
+      "explanation": "Pay attention to the position of Alif Sagheerah in both words.",
+      "recordingNote": "The first is recited differently from the second."
+    },
+    {
+      "juz": 2,
+      "surahNumber": 2,
+      "surahName": "Al-Baqarah",
+      "verseKey": "2:245",
+      "ruleCategory": null,
+      "affectedWord": "وَيَبْصُۜطُ",
+      "ruleTitle": "Read what is on top",
+      "explanation": "Should س be recited here or ص ? Read with what is written on the top.",
+      "recordingNote": "Recite with س"
+    }
+  ],
+   "3": [
+    {
+      "juz": 3,
+      "surahNumber": 2,
+      "surahName": "Al-Baqarah",
+      "verseKey": "2:275",
+      "ruleCategory": "Alif Sagheerah (الف صغيرة)",
+      "affectedWord": "ٱلرِّبَوٰا۟",
+      "ruleTitle": "Position of Alif Sagheerah",
+      "explanation": "Although we see a Waw here, but only the Alif Sagheerah will be pronounced."
+    },
+    {
+      "juz": 3,
+      "surahNumber": 2,
+      "surahName": "Al-Baqarah",
+      "verseKey": "2:283",
+      "ruleCategory": "Hamza tul Wasl (همزة الوصل)",
+      "affectedWord": "ٱلَّذِى ٱؤْتُمِنَ",
+      "ruleTitle": "Hamza tul Wasl",
+      "explanation": "1. When joining, hamza tul wasl will be skipped and ٱلَّذِى will be connected to the hamza sakin (ؤْ).\n 2. When starting from ٱؤْتُمِنَ, hamza tul wasl will get a Dhammah and the Hamza Qata' (ؤ) will be changed to Wao (و) اُوتُمِنَ."
+    },
+    {
+      "juz": 3,
+      "surahNumber": 3,
+      "surahName": "Aal-e-Imraan",
+      "verseKeys": ["3:1","3:2"],
+      "ruleCategory": "Mad e Lazim (مد لازم)",
+      "affectedWords": {
+        "3:1": "الٓمٓ",
+        "3:2": "ٱللَّهُ"
+      },
+      "ruleTitle": "Different Ways of Reciting Mad e Lazim",
+      "explanation": "1. Stop at first ayah and give Fathah to Hamzatul Wasl in the starting of next ayah. الف لاااااا مييييييم . اَلله\n2. After reciting الٓمٓ with its due madd elongation (6 counts on laam and meem), give the meem a Fathah and join it with the word Allah. الف لاااااا مييييييمَ اللَّه \n3. As we are giving Meem a Harakah now we can skip the 6 counts if Madd here in meem, two counts is enough. الف لاااااا مييمَ اللَّه "
+    }
+   ],
+   "4":[
+    {
+      "juz": 4,
+      "surahNumber": 4,
+      "surahName": "An-Nisaa",
+      "verseKey": "4:1",
+      "ruleCategory": "Fahatain (فَتْحَتين)",
+      "affectedWord": "وَنِسَآءً",
+      "ruleTitle": "Fathatain converted to Alif Madd",
+      "explanation": "Stopping at this will convert the Tanween on Hamza to Alif Madd."
+    }
+   ],
+   "5":[
+    {
+      "juz": 5,
+      "surahNumber": 4,
+      "surahName": "An-Nisaa",
+      "verseKey": "4:46",
+      "ruleCategory": "Iqlab (إقلاب)",
+      "affectedWord": "لَيًّۢا",
+      "ruleTitle": "Iqlab",
+      "explanation": "Change the Tanween into a Meem Sakin.\nNote: The Ya before it is with Shaddah and it needs its required timing and Grip."
+    },
+    {
+      "juz": 5,
+      "surahNumber": 4,
+      "surahName": "An-Nisaa",
+      "verseKey": "4:86",
+      "ruleCategory": "",
+      "affectedWord": "حُيِّيتُم",
+      "ruleTitle": "Complete Due Time",
+      "explanation": "There are three yaas here, two in Shaddah then one. Give Shaadah the required grip then the third yaa its due time."
+    },
+    {
+      "juz": 5,
+      "surahNumber": 4,
+      "surahName": "An-Nisaa",
+      "verseKey": "4:109",
+      "ruleCategory": "Madd e Munfasil (مد منفصل)",
+      "affectedWord": "هَـٰٓأَنتُمْ",
+      "ruleTitle": "Madd e Munfasil Hukmi",
+      "explanation": "Complete 4 counts without cutting voice in between.\n Same word appears in the following ayahs: \n1. Aal-e-Imraan 3:66\n2. Aal-e-Imraan 3:119\n3. Muhammad 47:38"
+    },
+    {
+      "juz": 5,
+      "surahNumber": 4,
+      "surahName": "An-Nisaa",
+      "verseKey": "4:113",
+      "ruleCategory": "Idhghaam (إدغام)",
+      "affectedWord": "لَهَمَّت طَّآئِفَةٌ",
+      "ruleTitle": "Idhghaam Kamil Mutajanisain",
+      "explanation": "The ت will be completely merged into the ط and the ط will be pronounced with Shaddah."
+    },
+    {
+      "juz": 5,
+      "surahNumber": 4,
+      "surahName": "An-Nisaa",
+      "verseKey": "4:119",
+      "ruleCategory": "Position of Hamza (ء)",
+      "affectedWord":"وَلَأُضِلَّنَّهُمْ وَلَأُمَنِّيَنَّهُمْ وَلَـَٔامُرَنَّهُمْ ",
+      "ruleTitle": "Different Positions of Hamza with Alif",
+      "explanation": "1. لأ : The hamza is on the letter alif, both the laam and and hamza are read with a Harakah. (وَلَأُضِلَّنَّهُمْ وَلَأُمَنِّيَنَّهُمْ). \n2. لَـَٔا : The Hamza is between laam and alif. We read Laam with its harakah and Hamza with Alif Madd. (وَلَـَٔامُرَنَّهُمْ) \n3. لا : There is no Hamza in this we read Laam with Alif Madd as Laa."
+    }
+   ],
+   "6":[
+    {
+      "juz": 6,
+      "surahNumber": 5,
+      "surahName": "Al-Ma'idah",
+      "verseKey": "5:28",
+      "ruleCategory": "Idhghaam (إدغام)",
+      "affectedWord":"بَسَطتَ",
+      "ruleTitle": "Idhghaam Naqis Mutajanisain",
+      "explanation": "The letter ط does not loose its heaviness completely. Enter with the heaviness of ط and finish it with تَ"
+    }
+   ],
+  "7":[
+    {
+      "juz": 7,
+      "surahNumber": 5,
+      "surahName": "Al-Ma'idah",
+      "verseKey": "5:111",
+      "ruleCategory": "",
+      "affectedWord":"ٱلْحَوَارِيِّـۧنَ",
+      "ruleTitle": "Complete Due Time",
+      "explanation": "There are three yaas in this word. Two in the Shaddah and one after it. Give the Shaddah the required grip then the third yaa its due time of yaa sagheerah."
+    },
+    {
+      "juz": 7,
+      "surahNumber": 6,
+      "surahName": "Al-An'am",
+      "verseKey": "6:80",
+      "ruleCategory": "Mad e Lazim (مد لازم)",
+      "affectedWord":"أَتُحَـٰٓجُّوٓنِّى",
+      "ruleTitle": "Multiple Madd Lazim in a Word",
+      "explanation": "This word has multiple Mudood, two Mushaddad letters. Make sure to give all madd lazim their required time (6 counts), noon mushaddad its due time (2 counts) and madd asli at the end (2 counts)."
+    }
+  ],
+  "8":[
+
+    {
+      "juz": 8,
+      "surahNumber": 6,
+      "surahName": "Al-An'am",
+      "verseKey": "6:144",
+      "ruleCategory": "Tasheel (تسهيل)",
+      "affectedWord":"ءَآلذَّكَرَيْنِ",
+      "ruleTitle": "Tasheel",
+      "explanation": "There are two ways to recite this word. \n1. Give 6 count Madd Lazim Qalmi Musaqqal elongation. OR\n2. Tasheel : Read the Hamza with a soft tone."
+    },
+    {
+      "juz": 8,
+      "surahNumber": 7,
+      "surahName": "Al-Aa'raaf",
+      "verseKey": "7:20",
+      "ruleCategory": "Wao Sagheerah (و صغيرة)",
+      "affectedWord":"وُۥرِىَ",
+      "ruleTitle": "Wao Sagheera",
+      "explanation": "Be careful not to miss the 2 counts of و صغيرة. Recite wooriya not ooriya."
+    },
+    {
+      "juz": 8,
+      "surahNumber": 7,
+      "surahName": "Al-Aa'raaf",
+      "verseKey": "7:22",
+      "ruleCategory": "Nabr (نبر)",
+      "affectedWord":"ذَاقَا ٱلشَّجَرَةَ",
+      "ruleTitle": "Nabr",
+      "explanation": "Usually the alif in ذَاقَا is dropped when we read by joining it according to the rules of Ijtima us Sakinain (two sakin letters coming together). But here and in other places of the Quran the ailf is indicitive of dual (تثنيه). Therefore the joining should be done with Nabr (a slight raising of voice) on the Alif to indicate the presence of the dual word. "
+    }
+  ],
+  "9":[
+    {
+      "juz": 9,
+      "surahNumber": 7,
+      "surahName": "Al-Aa'raaf",
+      "verseKey": "7:176",
+      "ruleCategory": "",
+      "affectedWord":"يَلْهَث ۚ ذَّٰلِكَ",
+      "ruleTitle": "Careful Join",
+      "explanation": "If reciting without stopping we skip ث completely. If stopping at يَلْهَث the ث will be clearly read."
+    },
+    {
+      "juz": 9,
+      "surahNumber": 7,
+      "surahName": "Al-Aa'raaf",
+      "verseKey": "7:196",
+      "ruleCategory": "Mad Tamkeen (مد تمكين)",
+      "affectedWord":"وَلِـِّۧىَ",
+      "ruleTitle": "Mad Tamkeen",
+      "explanation": "2 counts of Mad Tamkeen have to be given on the ي to prevent it from merging into the other ىَ and to clearly sound it."
+    },
+    {
+      "juz": 9,
+      "surahNumber": 8,
+      "surahName": "Al-Anfaal",
+      "verseKey": "8:72",
+      "ruleCategory": "Idghaam Mislain (إدغام متماثلين)",
+      "affectedWord":"ءَاوَوا۟ وَّنَصَرُوٓا۟",
+      "ruleTitle": "Mad Badal & Idghaam Mislain",
+      "explanation": "Take care of the Mad Badal in the beginning (ءَا) and the 3 و which are Idhaam Mislain. The first و is with Shaddah and the second و is with Sukoon and the third و is with Dhammah."
+    }
+  ],
+  "10":[
+    {
+      "juz": 10,
+      "surahNumber": 9,
+      "surahName": "At-Tawbah",
+      "verseKey": "9:3",
+      "ruleCategory": "Mad Badal (مد بدل)",
+      "affectedWord":"وَأَذَٰنٌ",
+      "ruleTitle": "Mad Badal",
+      "explanation": "Take care of the Mad Badal in the beginning and the alif sagheera after ذ."
+    }
+  ],
+  "11":[
+    {
+      "juz": 11,
+      "surahNumber": 10,
+      "surahName": "Al-Younus",
+      "verseKey": "10:35",
+      "ruleCategory": "",
+      "affectedWord":"يَهِدِّىٓ",
+      "ruleTitle": "Take care of the Differnt words",
+      "explanation": "Take care of the three variations of the words يهدى: \n1: يَهْدِىٓ - Comes twice with the مد فرعى at the end (stretch for 4 counts) \n2:  يَهْدِى - Comes once with the مد طبعى at the end (stretch for 2 counts) \n3: يَهِدِّىٓ - Comes once with the shaddah on د and  مد فرعى and the end (the highlighted word)"
+    },
+    {
+      "juz": 11,
+      "surahNumber": 10,
+      "surahName": "Al-Younus",
+      "verseKeys": ["10:51","10:91"],
+      "ruleCategory": "Tasheel (تسهيل)",
+      "affectedWords":{
+        "10:51":"ءَآلْـَٔـٰنَ",
+        "10:91":"ءَآلْـَٔـٰنَ"
+      },
+      "ruleTitle": "Tasheel",
+      "explanation": "There are two ways to recite this word. \n1. Give 6 count Madd Lazim Qalmi Mukhaffaf elongation. OR\n2. Tasheel : Read the Hamza with a soft tone."
+    },
+    {
+      "juz": 11,
+      "surahNumber": 10,
+      "surahName": "Al-Younus",
+      "verseKey": "10:75",
+      "ruleCategory": "Sifr Mustadir (الصفر المستدير)",
+      "affectedWord":"وَمَلَإِي۟هِۦ",
+      "ruleTitle": "Sifr mustadir",
+      "explanation": "Its not a yaa mad here, the yaa has a small circle on top of it called الصفر المستدير which indicates that it will not be recited."
+    }
+  ],
+ "12": [
+    {
+      "juz": 12,
+      "surahNumber": 11,
+      "surahName": "Hud",
+      "verseKey": "11:41",
+      "ruleCategory": "Imalah (الإمالة)",
+      "affectedWord": "مَجْر۪ىٰهَا",
+      "ruleTitle": "Imalah in Surah Hud",
+      "explanation": "The PDF describes a soft tilt in the vowel, rather than a full 'aa' sound or a pure 'ee' sound."
+    },
+    {
+      "juz": 12,
+      "surahNumber": 11,
+      "surahName": "Hud",
+      "verseKey": "11:42",
+      "ruleCategory": "Idhghaam (إدغام)",
+      "affectedWord": "ٱرْكَب مَّعَنَا",
+      "ruleTitle": "Idghaam",
+      "explanation": "1. If stopping at ٱرْكَب the ب will be clearly recited. \n2. If joining with the next word Idghaam will be applied and ب will be skipped only مّ will be recited with ghunnah."
+    },
+    {
+      "juz": 12,
+      "surahNumber": 12,
+      "surahName": "Yusuf",
+      "verseKey": "12:11",
+      "ruleCategory": "Ishmaam (اشمام)",
+      "affectedWord": "تَأْمَ۫نَّا",
+      "ruleTitle": "Ishmaam",
+      "explanation": "Recite the highlighted word with Ishmaam -  by briefly rounding your lips into the shape of a dammah without making any sound on ن . It is a visual cue rather than an audible one."
+    },
+    {
+      "juz": 12,
+      "surahNumber": 12,
+      "surahName": "Yusuf",
+      "verseKeys": ["12:39","12:41"],
+      "ruleCategory": "",
+      "affectedWords":{"12:39":"يَـٰصَـٰحِبَىِ ٱلسِّجْنِ", "12:41":"يَـٰصَـٰحِبَىِ ٱلسِّجْنِ"},
+      "ruleTitle": "Joining Clearly",
+      "explanation": "While joining with the next letter, make sure to  join yaa kasrah with its clear voice."
+    }
+  ],
+  "15":[
+    {
+      "juz": 15,
+      "surahNumber": 17,
+      "surahName": "Al-Israa",
+      "verseKey": "17:7",
+      "ruleCategory": "Mudood (مدود)",
+      "affectedWord":"لِيَسُـۥٓـُٔوا۟ وُجُوهَكُمْ",
+      "ruleTitle": "Multiple Mad in One Word",
+      "explanation": "Give all mudood their required timings. Pronounce the و in وُجُوهَكُمْ clearly as wo and not oo."
+    },
+    {
+      "juz": 15,
+      "surahNumber": 17,
+      "surahName": "Al-Israa",
+      "verseKey": "17:64",
+      "ruleCategory": "",
+      "affectedWord":"وَرَجِلِكَ",
+      "ruleTitle": "Special Word",
+      "explanation": "Dont miss the Kasra on ج here (other qira'at have a sukoon on ج only Hafs an Asim has a kasra)."
+    },
+    {
+      "juz": 15,
+      "surahNumber": 17,
+      "surahName": "Al-Israa",
+      "verseKey": "17:110",
+      "ruleCategory": "Shaddah (شدة)",
+      "affectedWord":"أَيًّا مَّا تَدْعُوا۟",
+      "ruleTitle": "Shaddah on ي",
+      "explanation": "Dont miss the shaddah on ي here. First give shaddah its due stress then apply idhgaam rule. Dont miss the ghunnah on م after tanween."
+    },
+    {
+      "juz": 15,
+      "surahNumber": 18,
+      "surahName": "Al-Kahf",
+      "verseKey": "18:16",
+      "ruleCategory": "Siffat us Shiddah (صفت الشِدة)",
+      "affectedWord":"فَأْوُۥٓا۟",
+      "ruleTitle": "Shiddah on Hamza",
+      "explanation": "Cut both voice and air at Hamza sakin (shiddah). Followed by Mad at wao sagheerah (4 counts)."
+    }
+  ],
+  "16":[
+    {
+      "juz": 16,
+      "surahNumber": 18,
+      "surahName": "Al-Kahf",
+      "verseKeys": ["18:77","18:88"],
+      "ruleCategory": "Ijtima us Sakinain (اجتماع الساكنين)",
+      "affectedWords":{"18:77":"قَرْيَةٍ ٱسْتَطْعَمَآ", "18:88":"جَزَآءً ٱلْحُسْنَىٰ"},
+      "ruleTitle": "Ijtima us Sakinain & Opening of Tanween",
+      "explanation": "In these two words there’s ijtima’ us saakinaian, two saakins are together.\n We will open the tanween and give it a Kasrah, skip the Hamza tul Wasl, and join Noon Kasra with the next Sakin Letter.\n(In the Indo Pak mushaf, a small noon with kasrah is written in all these cases."
+    },
+    {
+      "juz": 16,
+      "surahNumber": 19,
+      "surahName": "Maryam",
+      "verseKey": "19:1",
+      "ruleCategory": "Mudood (مدود)",
+      "affectedWord":"كٓهيعٓصٓ",
+      "ruleTitle": "Different Mad ELongations",
+      "explanation": "There are different elongations of Mad here. \n1. Mad Lazim on كٓ (6counts) \n2. Mad Asli on ه and ي (2 counts) \n3.Mad Lazim on عٓ and صٓ \n Dont forgent he Hevy Ikhfa after عٓ and the Qalqala at the end of صٓ ! \n  كااااااف + ها + يا + عيييييين + (اخفا مفخم) + صااااااد (قلقله)"
+    }
+  ],
+  "17":[
+    {
+      "juz": 17,
+      "surahNumber": 21,
+      "surahName": "Anbiya",
+      "verseKey": "21:88",
+      "ruleCategory": "Ikhfa (اخفا)",
+      "affectedWord":"نُـۨجِى",
+      "ruleTitle": "Ikhfa on نْ",
+      "explanation": "Pronounce the small noon sakin with Ikhfa as there is an Ikhfa letter after it."
+    }
+  ],
+  "19":[
+    {
+      "juz": 19,
+      "surahNumber": 25,
+      "surahName": "Al-Furqan",
+      "verseKey": "25:69",
+      "ruleCategory": "Mad Sila Sughra (مد صلة صغرى)",
+      "affectedWord":"فِيهِۦ مُهَانًا",
+      "ruleTitle": "Mad Sila Sughra Exception",
+      "explanation": "This is an exception in the rule of Mad Sila Sughra. We will give a Mad here although a condition is missing here."
+    },
+    {
+      "juz": 19,
+      "surahNumber": 26,
+      "surahName": "Ash-Shu'ara",
+      "verseKey": "26:63",
+      "ruleCategory": "Light Or Heavy",
+      "affectedWord":"فِرْقٍ",
+      "ruleTitle": "Light or Heavy ر",
+      "explanation": "There is a choice in reciting the ر Heavy or Light.\n Heavy: ر has a kasrah before it, but the next letter is a harf e mustaa'liyah (ق) \nLight: ر has a kasrah before it and the harf e mustaa'liyah is also with kasratain."
+    },
+    {
+      "juz": 19,
+      "surahNumber": 27,
+      "surahName": "An-Namal",
+      "verseKey": "27:10",
+      "ruleCategory": "Mad e Lazim (مد لازم)",
+      "affectedWord":"جَآنٌّ",
+      "ruleTitle": "Mad Lazim & Idhghaam",
+      "explanation": "Give 6 counts on the Mad Lazim. Don't miss the idhghaam between نّ and و."
+    },
+    {
+      "juz": 19,
+      "surahNumber": 27,
+      "surahName": "An-Namal",
+      "verseKey": "27:36",
+      "ruleCategory": "Special Stop",
+      "affectedWord":"ءَاتَىٰنِۦَ",
+      "ruleTitle": "Stopping rule Specific to this word only",
+      "explanation": "While stopping at ءَاتَىٰنِۦَ\n1. Stop with yaa mad: Aa taa nii OR\n2. Stop by giving noon a sukoon: Aa taan"
+    }
+  ],
+  "21":[
+    {
+      "juz": 21,
+      "surahNumber": 30,
+      "surahName": "Ar-Rum",
+      "verseKey": "30:10",
+      "ruleCategory": "Mudood (مدود)",
+      "affectedWord":"أَسَـٰٓـُٔوا۟ ٱلسُّوٓأَىٰٓ",
+      "ruleTitle": "Multiple Mad",
+      "explanation": "All the 3 mudood are مد فرعى make sure to give each mad its due elongation time."
+    },
+    {
+      "juz": 21,
+      "surahNumber": 30,
+      "surahName": "Ar-Rum",
+      "verseKey": "30:22",
+      "ruleCategory": "Kasra (كسره)",
+      "affectedWord":"لِّلْعَـٰلِمِينَ",
+      "ruleTitle": "Clarify the Kasra",
+      "explanation": "Clearly pronounce the Kasra on ل"
+    },
+    {
+      "juz": 21,
+      "surahNumber": 30,
+      "surahName": "Ar-Rum",
+      "verseKey": "30:54",
+      "ruleCategory": "Harakah (حركة)",
+      "affectedWord":"ضَعْفٍ ثُمَّ جَعَلَ مِنۢ بَعْدِ ضَعْفٍ قُوَّةً ثُمَّ جَعَلَ مِنۢ بَعْدِ قُوَّةٍ ضَعْفًا",
+      "ruleTitle": "Dhammah & Fatha",
+      "explanation": "The Harakah on ض in all three instances of ضعف can be Fatha or Dhammah (ضُعْفٍ) both are correct."
+    }
+  ],
+  "23":[
+    {
+      "juz": 23,
+      "surahNumber": 37,
+      "surahName": "As-Saffat",
+      "verseKey": "37:130",
+      "ruleCategory": "Incorrect Stop",
+      "affectedWord":"إِلْ يَاسِينَ",
+      "ruleTitle": "Incorrect Stop",
+      "explanation": "We can not stop at اِلْ here although it is written separately."
+    }
+  ],
+  "24":[
+    {
+      "juz": 24,
+      "surahNumber": 41,
+      "surahName": "Fussilat",
+      "verseKey": "41:29",
+      "ruleCategory": "Dual Form (تثنيه)",
+      "affectedWord":"ٱلَّذَيْنِ",
+      "ruleTitle": "Dual Form of Word",
+      "explanation": "Focus on the Harakah of ذ it has a fatha on it different from the usual occurence of اَلَّذِيْنَ, this is the dual form with a fatha on ذ"
+    },
+    {
+      "juz": 24,
+      "surahNumber": 41,
+      "surahName": "Fussilat",
+      "verseKey": "41:44",
+      "ruleCategory": "Tasheel (تسهيل)",
+      "affectedWord":"ءَا۬عْجَمِىٌّ",
+      "ruleTitle": "Tasheel",
+      "explanation": "This word can only be read with Tasheel - read the Hamza with a soft tone"
+    }
+  ],
+  "26":[
+    {
+      "juz": 26,
+      "surahNumber": 49,
+      "surahName": "Fussilat",
+      "verseKey": "49:11",
+      "ruleCategory": "Harakah (حركة)",
+      "affectedWord":"بِئْسَ ٱلِٱسْمُ",
+      "ruleTitle": "The Harakah on ل",
+      "explanation": "The Harakah on ل here is Kasrah do not drop it."
+    }
+  ],
+  "27":[
+    {
+      "juz": 27,
+      "surahNumber": 52,
+      "surahName": "At-Tur",
+      "verseKey": "52:37",
+      "ruleCategory": "",
+      "affectedWord":"ٱلْمُصَۣيْطِرُونَ",
+      "ruleTitle": "Can be Recited with both س and ص",
+      "explanation": "The word can be recited with both س and ص. Preferrd is ص"
+    },
+    {
+      "juz": 27,
+      "surahNumber": 54,
+      "surahName": "Al-Qamar",
+      "verseKeys": ["54:2","54:3"],
+      "ruleCategory": "Nabr (نبر)",
+      "affectedWords":{"54:2":"مُّسْتَمِرٌّ","54:3":"مُّسْتَقِرٌّ"},
+      "ruleTitle": "Nabr on ر",
+      "explanation": "The stopping on ر will be with nabr (a slight raising of voice)"
+    }
+  ],
+  "28":[
+    {
+      "juz": 28,
+      "surahNumber": 65,
+      "surahName": "At-Talaq",
+      "verseKey": "65:4",
+      "ruleCategory": "Sifr Mustadir (الصفر المستدير)",
+      "affectedWord":"وَأُو۟لَـٰتُ",
+      "ruleTitle": "Sifr mustadir",
+      "explanation": "The و has a small circle on top of it called Sifr Mustadir indicating that it will not be pronounced."
+    }
+  ],
+  "29":[
+    {
+      "juz": 29,
+      "surahNumber": 77,
+      "surahName": "Al-Mursalat",
+      "verseKey": "77:20",
+      "ruleCategory": "Idhghaam Mutajanisayn (إدغام المتجانسين)",
+      "affectedWord":"نَخْلُقكُّم",
+      "ruleTitle": "Idhghaam Mutajanisain",
+      "explanation": "Both Idhghaam Kaamil (complete merging of ق into ك) and Idhghaam Naqis (starting with the sound of ق and ending with ك) are allowed here."
+    }
+  ],
+  "30":[
+    {
+      "juz": 30,
+      "surahNumber": 89,
+      "surahName": "Al-Fajr",
+      "verseKey": "89:28",
+      "ruleCategory": "Heavy Letter",
+      "affectedWord":"ٱرْجِعِىٓ",
+      "ruleTitle": "Heavy ر",
+      "explanation": "The ر will be heavy here as the Kasrah behind it is temporary."
+    }
+  ]
+  
+}
+

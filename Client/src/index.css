@@ -1,4 +1,8 @@
-@import url('https://fonts.googleapis.com/css2?family=Alice&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alice&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap');
+
+/* =========================================
+   GLOBAL RESET & BASE STYLES
+========================================= */
 * {
     margin: 0;
     padding: 0;
@@ -25,6 +29,9 @@ a {
     cursor: pointer;
 }
 
+/* =========================================
+   NAVBAR
+========================================= */
 .navbar {
     width: 100%;
     padding: 20px 0;
@@ -35,7 +42,6 @@ a {
     width: 90%;
     max-width: 1200px;
     margin: 0 auto;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -60,167 +66,9 @@ a {
     opacity: 0.6;
 }
 
-.hero {
-    min-height: 75vh;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    text-align: center;
-
-    padding: 80px 20px;
-}
-
-.hero-content {
-    max-width: 800px;
-}
-
-.hero-label {
-    margin-bottom: 20px;
-
-    font-size: 14px;
-    font-weight: 600;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-}
-
-.hero h1 {
-    font-size: clamp(48px, 7vw, 88px);
-    line-height: 1.05;
-    margin-bottom: 28px;
-}
-
-.hero-description {
-    max-width: 600px;
-    margin: 0 auto 36px;
-
-    font-size: 18px;
-    line-height: 1.7;
-}
-
-.hero-buttons {
-    display: flex;
-    justify-content: center;
-    gap: 16px;
-    flex-wrap: wrap;
-}
-
-.primary-button,
-.secondary-button {
-    padding: 14px 24px;
-    border-radius: 8px;
-
-    font-size: 15px;
-    font-weight: 600;
-
-    transition: transform 0.2s ease;
-}
-
-.primary-button {
-    background: #1f2933;
-    color: white;
-}
-
-.secondary-button {
-    border: 1px solid #1f2933;
-}
-
-.primary-button:hover,
-.secondary-button:hover {
-    transform: translateY(-2px);
-}
-
-.features {
-    width: 90%;
-    max-width: 1200px;
-    margin: 0 auto;
-
-    padding: 100px 0;
-}
-
-.section-heading {
-    max-width: 600px;
-    margin-bottom: 50px;
-}
-
-.section-heading p {
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 2px;
-    margin-bottom: 15px;
-}
-
-.section-heading h2 {
-    font-size: 42px;
-    line-height: 1.2;
-}
-
-.features-grid {
-    display: grid;
-
-    grid-template-columns:
-        repeat(3, 1fr);
-
-    gap: 24px;
-}
-
-.feature-card {
-    padding: 32px;
-
-    border: 1px solid #ddd;
-    border-radius: 12px;
-
-    background: white;
-}
-
-.feature-card h3 {
-    margin-bottom: 14px;
-    font-size: 22px;
-}
-
-.feature-card p {
-    line-height: 1.7;
-}
-
-.footer {
-    border-top: 1px solid #ddd;
-    padding: 40px 0;
-}
-
-.footer-container {
-    width: 90%;
-    max-width: 1200px;
-    margin: 0 auto;
-
-    display: flex;
-    justify-content: space-between;
-}
-
-@media (max-width: 768px) {
-
-    .nav-links {
-        gap: 16px;
-    }
-
-    .hero {
-        min-height: 65vh;
-    }
-
-    .hero h1 {
-        font-size: 48px;
-    }
-
-    .features-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .footer-container {
-        flex-direction: column;
-        gap: 15px;
-    }
-}
-
+/* =========================================
+   HERO SECTION
+========================================= */
 .hero {
     position: relative;
     min-height: 75vh;
@@ -232,6 +80,13 @@ a {
     overflow: hidden;
     background: linear-gradient(135deg, #f9f5ee 0%, #f3efe9 100%);
     isolation: isolate;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 850px;
 }
 
 /* Background Wrapper */
@@ -246,25 +101,22 @@ a {
 /* Base Pattern Overlay */
 .pattern-layer {
     position: absolute;
-    inset: -50px; /* Offset to prevent edges clipping during rotation */
+    inset: -50px;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%231f2933' stroke-width='1' stroke-opacity='0.12'%3E%3Cpath d='M0 0l40 40M80 0L40 40M0 80l40-40M80 80L40 40'/%3E%3Cpath d='M40 0L80 40L40 80L0 40Z'/%3E%3Ccircle cx='40' cy='40' r='12'/%3E%3Ccircle cx='40' cy='40' r='28'/%3E%3Cpath d='M20 0v80M60 0v80M0 20h80M0 60h80'/%3E%3C/g%3E%3C/svg%3E");
     background-size: 80px 80px;
 }
 
-/* Layer 1: Slow subtle drift & pulse */
 .pattern-1 {
     opacity: 0.8;
     animation: patternFloat 25s linear infinite;
 }
 
-/* Layer 2: Counter-rotating secondary detail for depth */
 .pattern-2 {
     opacity: 0.4;
-    background-size: 160px 160px; /* Larger scale overlay */
+    background-size: 160px 160px;
     animation: patternRotate 60s linear infinite reverse;
 }
 
-/* Radial Vignette to keep text readable in center */
 .radial-vignette {
     position: absolute;
     inset: 0;
@@ -276,32 +128,11 @@ a {
     );
 }
 
-/* Keyframe Animations */
-@keyframes patternFloat {
-    0% {
-        transform: translate(0, 0) scale(1);
-    }
-    50% {
-        transform: translate(-20px, 20px) scale(1.02);
-    }
-    100% {
-        transform: translate(0, 0) scale(1);
-    }
-}
-
-@keyframes patternRotate {
-    0% {
-        transform: rotate(0deg);
-    }
-    100% {
-        transform: rotate(360deg);
-    }
-}
-
-/* Typography & Content Styles */
+/* Hero Elements */
 .hero-label {
     margin-bottom: 18px;
     font-size: 14px;
+    font-weight: 600;
     letter-spacing: 3px;
     text-transform: uppercase;
     color: #555555;
@@ -357,18 +188,31 @@ a {
     flex-wrap: wrap;
 }
 
+.primary-button,
+.secondary-button {
+    padding: 15px 24px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.3s ease, background 0.3s ease, color 0.3s ease;
+}
+
 .primary-button {
     display: inline-flex;
     align-items: center;
     gap: 12px;
-    padding: 15px 24px;
     background: #1f2933;
     color: #ffffff;
     border: 1px solid #1f2933;
-    border-radius: 8px;
-    font-size: 15px;
-    text-decoration: none;
-    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.secondary-button {
+    display: inline-flex;
+    align-items: center;
+    background: transparent;
+    color: #1f2933;
+    border: 1px solid #1f2933;
 }
 
 .button-arrow {
@@ -384,32 +228,1005 @@ a {
     transform: translateX(5px);
 }
 
-.secondary-button {
-    display: inline-flex;
-    align-items: center;
-    padding: 15px 24px;
-    background: transparent;
-    color: #1f2933;
-    border: 1px solid #1f2933;
-    border-radius: 8px;
-    font-size: 15px;
-    text-decoration: none;
-    transition: background 0.3s ease, color 0.3s ease;
-}
-
 .secondary-button:hover {
     background: #1f2933;
     color: #ffffff;
 }
 
-.hero-content {
-    position: relative;
-    z-index: 2;
-    width: 100%;
-    max-width: 850px;
+/* Animations */
+@keyframes patternFloat {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+    }
+    50% {
+        transform: translate(-20px, 20px) scale(1.02);
+    }
 }
 
+@keyframes patternRotate {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* =========================================
+   FEATURES SECTION
+========================================= */
+.features {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 100px 0;
+}
+
+.section-heading {
+    max-width: 600px;
+    margin-bottom: 50px;
+}
+
+.section-heading p {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.section-heading h2 {
+    font-size: 42px;
+    line-height: 1.2;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.feature-card {
+    padding: 32px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background: white;
+}
+
+.feature-card h3 {
+    margin-bottom: 14px;
+    font-size: 22px;
+}
+
+.feature-card p {
+    line-height: 1.7;
+}
+
+/* =========================================
+   ABOUT PAGE
+========================================= */
+.about-page {
+    width: 100%;
+    background: #ffffff;
+    color: #1f2933;
+}
+
+.about-hero {
+    min-height: 55vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 20px;
+    border-bottom: 1px solid rgba(31, 41, 51, 0.15);
+}
+
+.about-hero h1 {
+    margin: 0;
+    font-family: "Alice", serif;
+    font-size: clamp(60px, 10vw, 120px);
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -2px;
+    color: #1f2933;
+}
+
+.about-introduction,
+.about-qiraat {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 100px 0;
+}
+
+.about-introduction {
+    border-bottom: 1px solid rgba(31, 41, 51, 0.15);
+}
+
+.about-introduction h2,
+.about-qiraat h2 {
+    margin: 0 0 30px;
+    font-family: "Alice", serif;
+    font-size: clamp(36px, 5vw, 60px);
+    font-weight: 400;
+    line-height: 1.1;
+    color: #1f2933;
+}
+
+.about-introduction p,
+.about-qiraat p {
+    max-width: 700px;
+    margin: 0;
+    font-family: "Alice", serif;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #52606d;
+}
+
+/* =========================================
+   QURAN PAGE & SIDEBAR
+========================================= */
+.quran-page {
+    min-height: 100vh;
+
+    display: flex;
+
+    background: #ffffff;
+    color: #1f2933;
+}
+
+/* =========================================
+   JUZ SIDEBAR (FIXED SLIDE-IN)
+========================================= */
+
+.juz-sidebar {
+    position: relative;
+
+    width: 240px;
+    min-width: 240px;
+    height: 100vh;
+
+    padding: 30px 18px;
+
+    box-sizing: border-box;
+
+    background: #ffffff;
+
+    border-right: 1px solid rgba(31, 41, 51, 0.15);
+
+    overflow-y: auto;
+
+    transition:
+        width 0.3s ease,
+        min-width 0.3s ease,
+        padding 0.3s ease,
+        opacity 0.2s ease;
+}
+
+/*
+   NOTE: The sidebar-open / sidebar-closed state classes on <main> have been
+   renamed to sidebar-expanded / sidebar-collapsed to avoid colliding with
+   the unrelated .sidebar-open button class below (which styles the small
+   circular toggle button, not a layout state).
+*/
+
+/* Closed state: Slides cleanly off-screen without squishing text */
+/* .sidebar-collapsed .juz-sidebar {
+    width: 0;
+    min-width: 0;
+
+    padding-left: 0;
+    padding-right: 0;
+
+    opacity: 0;
+
+    overflow: hidden;
+
+    border: none;
+
+    pointer-events: none;
+} */
+
+.sidebar-collapsed .juz-sidebar {
+    display: none;
+}
+
+/* =========================================
+   SIDEBAR INNER CONTENT
+========================================= */
+
+.sidebar-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 0 5px 20px;
+    border-bottom: 1px solid rgba(31, 41, 51, 0.15);
+    white-space: nowrap;
+}
+
+.sidebar-header span {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #52606d;
+}
+
+.sidebar-header h2 {
+    margin: 7px 0 0;
+    font-family: "Alice", serif;
+    font-size: 30px;
+    font-weight: 400;
+    color: #1f2933;
+}
+
+.sidebar-close {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    color: #1f2933;
+    font-size: 23px;
+    line-height: 1;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.sidebar-close:hover {
+    background: #1f2933;
+    color: #ffffff;
+}
+
+.sidebar-rules {
+    display: block;
+    margin: 18px 0;
+    padding: 12px;
+    border: 1px solid #1f2933;
+    background: #1f2933;
+    color: #ffffff;
+    font-family: "Alice", serif;
+    font-size: 14px;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.sidebar-rules:hover {
+    background: #ffffff;
+    color: #1f2933;
+}
+
+.sidebar-juz-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.sidebar-juz {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 9px 10px;
+    border-left: 2px solid transparent;
+    color: #1f2933;
+    font-family: "Alice", serif;
+    font-size: 14px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.sidebar-juz span:first-child {
+    width: 24px;
+    color: #52606d;
+    font-size: 11px;
+    flex-shrink: 0;
+}
+
+.sidebar-juz:hover {
+    background: #f5f7f8;
+    border-left-color: #1f2933;
+}
+
+/* =========================================
+   SIDEBAR OPEN BUTTON
+   (This is the small circular toggle button rendered when the sidebar is
+   collapsed. It is unrelated to the .sidebar-expanded/.sidebar-collapsed
+   layout-state classes on <main> — keep this class name as-is.)
+========================================= */
+
+.sidebar-open {
+    position: absolute;
+
+    top: 25px;
+    left: 20px;
+
+    z-index: 20;
+
+    width: 40px;
+    height: 40px;
+
+    border: 1px solid #1f2933;
+    border-radius: 50%;
+
+    background: #ffffff;
+    color: #1f2933;
+
+    cursor: pointer;
+}
+
+.sidebar-open:hover {
+    background: #1f2933;
+    color: #ffffff;
+}
+/* =========================================
+   JUZ MAIN SECTION & ORBIT
+========================================= */
+.juz-section {
+    flex: 1;
+
+    min-width: 0;
+
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 70px 30px 100px;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+    position: relative;
+    --orbit-radius: 320px;
+    --pearl-size: 50px;
+    --center-size: 170px;
+}
+
+.juz-header {
+    text-align: center;
+    margin-bottom: 25px;
+    position: relative;
+    z-index: 10;
+}
+
+.juz-orbit-eyebrow {
+    margin: 0 0 10px;
+    font-size: 11px;
+    letter-spacing: 3.5px;
+    font-weight: 700;
+    color: #7b8794;
+    text-transform: uppercase;
+}
+
+.juz-header h1 {
+    margin: 0 0 14px;
+    font-family: "Alice", serif;
+    font-size: clamp(38px, 5.5vw, 62px);
+    font-weight: 400;
+    line-height: 1.1;
+    color: #1f2933;
+}
+
+.juz-orbit-subtitle {
+    display: block;
+    max-width: 620px;
+    margin: 0 auto;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #52606d;
+}
+
+/* =========================================
+   3D ORBIT CONTROLS BAR
+========================================= */
+.orbit-controls-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 15;
+}
+
+.orbit-mode-switch {
+    display: inline-flex;
+    background: #eae6dd;
+    padding: 4px;
+    border-radius: 30px;
+    border: 1px solid rgba(31, 41, 51, 0.12);
+}
+
+.mode-toggle-btn {
+    padding: 6px 16px;
+    border: none;
+    border-radius: 20px;
+    background: transparent;
+    color: #52606d;
+    font-family: "Alice", serif;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.25s ease;
+    cursor: pointer;
+}
+
+.mode-toggle-btn.active {
+    background: #1f2933;
+    color: #ffffff;
+    box-shadow: 0 2px 8px rgba(31, 41, 51, 0.2);
+}
+
+.orbit-action-buttons {
+    display: inline-flex;
+    gap: 8px;
+}
+
+.orbit-btn {
+    padding: 6px 14px;
+    border: 1px solid rgba(31, 41, 51, 0.18);
+    border-radius: 20px;
+    background: #ffffff;
+    color: #1f2933;
+    font-family: "Alice", serif;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.orbit-btn:hover {
+    background: #1f2933;
+    color: #ffffff;
+    border-color: #1f2933;
+}
+
+.orbit-hint-pill {
+    margin-bottom: 25px;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    color: #8c7355;
+    background: rgba(235, 220, 203, 0.45);
+    border: 1px dashed rgba(180, 155, 110, 0.5);
+    padding: 5px 16px;
+    border-radius: 20px;
+    transition: opacity 0.4s ease;
+    z-index: 10;
+}
+
+.orbit-hint-pill.faded {
+    opacity: 0.55;
+}
+
+/* =========================================
+   3D ORBIT VIEWPORT & STAGE
+========================================= */
+.juz-orbit-viewport {
+    position: relative;
+    width: 100%;
+    max-width: 960px;
+    height: 720px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    perspective: 1200px;
+    perspective-origin: 50% 50%;
+    cursor: grab;
+    user-select: none;
+    touch-action: none;
+    z-index: 10;
+}
+
+.juz-orbit-viewport.is-dragging {
+    cursor: grabbing;
+}
+
+/* Ambient Radial Celestial Glow */
+.orbit-ambient-glow {
+    position: absolute;
+    width: 640px;
+    height: 640px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle at center,
+        rgba(217, 185, 130, 0.18) 0%,
+        rgba(240, 230, 210, 0.08) 50%,
+        transparent 75%
+    );
+    pointer-events: none;
+    filter: blur(50px);
+    animation: ambientPulse 8s ease-in-out infinite alternate;
+}
+
+@keyframes ambientPulse {
+    0% { transform: scale(0.92); opacity: 0.65; }
+    100% { transform: scale(1.08); opacity: 0.95; }
+}
+
+/* 3D Scene Root */
+.orbit-3d-scene {
+    position: relative;
+    width: calc(var(--orbit-radius) * 2 + 100px);
+    height: calc(var(--orbit-radius) * 2 + 100px);
+    transform-style: preserve-3d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Ground Reflection / Planetary Shadow */
+.orbit-ground-shadow {
+    position: absolute;
+    width: calc(var(--orbit-radius) * 2.2);
+    height: calc(var(--orbit-radius) * 2.2);
+    border-radius: 50%;
+    background: radial-gradient(
+        ellipse at center,
+        rgba(31, 41, 51, 0.16) 0%,
+        rgba(31, 41, 51, 0.04) 50%,
+        transparent 70%
+    );
+    transform: rotateX(var(--pitch)) translateY(180px) scaleY(0.42);
+    filter: blur(16px);
+    pointer-events: none;
+    transition: opacity 0.6s ease;
+}
+
+.orbit-3d-scene.mode-2d .orbit-ground-shadow {
+    opacity: 0;
+}
+
+/* The 3D Orbital Plane */
+.orbit-plane {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transform: rotateX(var(--pitch)) rotateY(var(--yaw)) rotateZ(var(--rot));
+    transition: transform 0.05s linear;
+}
+
+.orbit-3d-scene.mode-2d .orbit-plane {
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* =========================================
+   CELESTIAL ASTROLABE RINGS ON PLANE
+========================================= */
+.orbit-pearl-track {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: calc(var(--orbit-radius) * 2);
+    height: calc(var(--orbit-radius) * 2);
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    border: 2px solid rgba(180, 150, 95, 0.45);
+    box-shadow:
+        0 0 25px rgba(212, 194, 157, 0.35),
+        inset 0 0 25px rgba(212, 194, 157, 0.2);
+    pointer-events: none;
+}
+
+.orbit-astrolabe-outer {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: calc(var(--orbit-radius) * 2 + 75px);
+    height: calc(var(--orbit-radius) * 2 + 75px);
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    border: 1px dashed rgba(31, 41, 51, 0.18);
+    pointer-events: none;
+}
+
+.astro-marker {
+    position: absolute;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: rgba(31, 41, 51, 0.45);
+    font-family: "Alice", serif;
+    font-weight: 600;
+}
+
+.m-north { top: 6px; left: 50%; transform: translateX(-50%); }
+.m-east { top: 50%; right: 6px; transform: translateY(-50%); }
+.m-south { bottom: 6px; left: 50%; transform: translateX(-50%); }
+.m-west { top: 50%; left: 6px; transform: translateY(-50%); }
+
+.orbit-astrolabe-inner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: calc(var(--orbit-radius) * 2 - 90px);
+    height: calc(var(--orbit-radius) * 2 - 90px);
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    border: 1px solid rgba(180, 150, 95, 0.25);
+    pointer-events: none;
+}
+
+.orbit-center-corona {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: calc(var(--center-size) + 40px);
+    height: calc(var(--center-size) + 40px);
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    border: 1px dashed rgba(217, 119, 6, 0.35);
+    pointer-events: none;
+    animation: spinCorona 45s linear infinite;
+}
+
+@keyframes spinCorona {
+    0% { transform: translate(-50%, -50%) rotate(0deg); }
+    100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+/* =========================================
+   CENTRAL 3D NUCLEUS (INITIAL & BASIC RULES)
+========================================= */
+.rules-center-3d {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: var(--center-size);
+    height: var(--center-size);
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #2f3e46 0%, #1f2933 60%, #0d131a 100%);
+    border: 2px solid #b59f72;
+    color: #ffffff;
+    font-family: "Alice", serif;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transform: translate(-50%, -50%)
+               rotateZ(calc(-1 * var(--rot)))
+               rotateY(calc(-1 * var(--yaw)))
+               rotateX(calc(-1 * var(--pitch)))
+               translateZ(20px);
+    transform-style: preserve-3d;
+    box-shadow:
+        0 14px 35px rgba(31, 41, 51, 0.35),
+        inset 0 3px 6px rgba(255, 255, 255, 0.3),
+        inset 0 -5px 12px rgba(0, 0, 0, 0.6),
+        0 0 25px rgba(217, 119, 6, 0.25);
+    transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.4, 1), box-shadow 0.3s ease;
+    z-index: 25;
+}
+
+.rules-center-3d:hover {
+    transform: translate(-50%, -50%)
+               rotateZ(calc(-1 * var(--rot)))
+               rotateY(calc(-1 * var(--yaw)))
+               rotateX(calc(-1 * var(--pitch)))
+               translateZ(45px)
+               scale(1.08);
+    box-shadow:
+        0 20px 45px rgba(31, 41, 51, 0.45),
+        inset 0 3px 6px rgba(255, 255, 255, 0.4),
+        0 0 35px rgba(217, 119, 6, 0.5);
+}
+
+.rules-center-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    z-index: 2;
+    padding: 10px;
+}
+
+.rules-center-content span {
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+.center-symbol {
+    font-size: 20px;
+    color: #fde68a;
+    line-height: 1;
+}
+
+.rules-center-rim {
+    position: absolute;
+    inset: -6px;
+    border-radius: 50%;
+    border: 1px solid rgba(212, 194, 157, 0.3);
+    pointer-events: none;
+}
+
+/* =========================================
+   THE 30 JUZ PEARLS (3D BILLBOARDING)
+========================================= */
+.juz-pearl-anchor {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    transform: rotateZ(calc(var(--i) * 12deg)) translateY(calc(-1 * var(--orbit-radius)));
+    transform-style: preserve-3d;
+}
+
+.juz-pearl-button {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: var(--pearl-size);
+    height: var(--pearl-size);
+    border-radius: 50%;
+    /* True 3D Billboarding: Counter-rotates so pearl always faces the viewer upright */
+    transform: translate(-50%, -50%)
+               rotateZ(calc(var(--i) * -12deg - var(--rot)))
+               rotateY(calc(-1 * var(--yaw)))
+               rotateX(calc(-1 * var(--pitch)));
+    transform-style: preserve-3d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    background: radial-gradient(circle at 35% 30%, #ffffff 0%, #fbf9f4 35%, #ebe1d0 70%, #c4af87 100%);
+    color: #1f2933;
+    font-family: "Alice", serif;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid rgba(175, 145, 90, 0.5);
+    box-shadow:
+        inset 0 3px 6px rgba(255, 255, 255, 0.95),
+        inset 0 -3px 6px rgba(130, 105, 60, 0.35),
+        0 5px 14px rgba(31, 41, 51, 0.16),
+        0 0 10px rgba(212, 194, 157, 0.3);
+    transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.4, 1), box-shadow 0.25s ease;
+    cursor: pointer;
+    z-index: 10;
+}
+
+/* Pearl with Critical Rules (Amber / Gold Sheen) */
+.juz-pearl-button.has-rules {
+    background: radial-gradient(circle at 35% 30%, #ffffff 0%, #fffbf0 30%, #fde68a 65%, #d97706 100%);
+    border: 1.5px solid #d97706;
+    color: #451a03;
+    box-shadow:
+        inset 0 3px 6px rgba(255, 255, 255, 0.95),
+        inset 0 -3px 6px rgba(180, 83, 9, 0.4),
+        0 6px 16px rgba(217, 119, 6, 0.35),
+        0 0 18px rgba(245, 158, 11, 0.45);
+    animation: pearlGlowPulse 3s ease-in-out infinite alternate;
+}
+
+@keyframes pearlGlowPulse {
+    0% {
+        box-shadow:
+            inset 0 3px 6px rgba(255, 255, 255, 0.95),
+            inset 0 -3px 6px rgba(180, 83, 9, 0.4),
+            0 5px 14px rgba(217, 119, 6, 0.3),
+            0 0 14px rgba(245, 158, 11, 0.35);
+    }
+    100% {
+        box-shadow:
+            inset 0 3px 6px rgba(255, 255, 255, 0.95),
+            inset 0 -3px 6px rgba(180, 83, 9, 0.4),
+            0 8px 22px rgba(217, 119, 6, 0.5),
+            0 0 24px rgba(245, 158, 11, 0.65);
+    }
+}
+
+.pearl-number {
+    position: relative;
+    z-index: 2;
+    line-height: 1;
+}
+
+.pearl-gem-indicator {
+    position: absolute;
+    top: -5px;
+    right: -2px;
+    font-size: 11px;
+    color: #d97706;
+    background: #ffffff;
+    border-radius: 50%;
+    width: 14px;
+    height: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+    z-index: 3;
+}
+
+.pearl-specular-highlight {
+    position: absolute;
+    top: 5px;
+    left: 8px;
+    width: 10px;
+    height: 7px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.85);
+    transform: rotate(-30deg);
+    pointer-events: none;
+}
+
+/* Pearl Hover Elevation & Depth Lift */
+.juz-pearl-button:hover,
+.juz-pearl-button.is-hovered {
+    transform: translate(-50%, -50%)
+               rotateZ(calc(var(--i) * -12deg - var(--rot)))
+               rotateY(calc(-1 * var(--yaw)))
+               rotateX(calc(-1 * var(--pitch)))
+               translateZ(35px)
+               scale(1.22);
+    box-shadow:
+        inset 0 4px 8px rgba(255, 255, 255, 1),
+        inset 0 -4px 8px rgba(130, 105, 60, 0.4),
+        0 12px 28px rgba(31, 41, 51, 0.28),
+        0 0 25px rgba(217, 119, 6, 0.5);
+    z-index: 50;
+}
+
+/* =========================================
+   3D FLOATING TOOLTIP PREVIEW
+========================================= */
+.pearl-tooltip {
+    position: absolute;
+    bottom: calc(100% + 14px);
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: 230px;
+    background: #1f2933;
+    color: #ffffff;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 12px;
+    line-height: 1.4;
+    text-align: left;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+    border: 1px solid rgba(212, 194, 157, 0.4);
+    pointer-events: none;
+    z-index: 100;
+    white-space: normal;
+}
+
+.tooltip-top-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.tooltip-juz-title {
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    font-size: 11px;
+    color: #fde68a;
+}
+
+.tooltip-count-badge {
+    font-size: 10px;
+    color: #fde68a;
+    background: rgba(217, 119, 6, 0.3);
+    padding: 2px 6px;
+    border-radius: 10px;
+}
+
+.tooltip-surah-line {
+    font-size: 12px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.tooltip-rule-name {
+    font-size: 11px;
+    color: #cbd5e1;
+    margin-top: 2px;
+}
+
+.tooltip-empty-hint {
+    font-size: 11px;
+    color: #cbd5e1;
+}
+
+.tooltip-arrow {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 6px;
+    border-style: solid;
+    border-color: #1f2933 transparent transparent transparent;
+}
+
+/* =========================================
+   ORBIT LEGEND FOOTER
+========================================= */
+.orbit-legend {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    margin-top: 15px;
+    font-size: 13px;
+    color: #52606d;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 10;
+}
+
+.legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.legend-pearl {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #ffffff 0%, #ebe1d0 70%, #c4af87 100%);
+    border: 1px solid rgba(175, 145, 90, 0.5);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.legend-pearl.has-rules {
+    background: radial-gradient(circle at 35% 30%, #ffffff 0%, #fde68a 65%, #d97706 100%);
+    border-color: #d97706;
+}
+
+.legend-gem {
+    font-size: 8px;
+    color: #451a03;
+}
+
+.sidebar-rule-dot {
+    margin-left: auto;
+    font-size: 11px;
+    color: #d97706;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+.footer {
+    border-top: 1px solid #ddd;
+    padding: 40px 0;
+}
+
+.footer-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* =========================================
+   RESPONSIVE STYLES (MOBILE)
+========================================= */
 @media (max-width: 768px) {
+    .nav-links {
+        gap: 16px;
+    }
+
     .hero {
         min-height: 75vh;
         padding: 80px 20px;
@@ -423,137 +1240,15 @@ a {
     .hero-description {
         font-size: 16px;
     }
-}
 
-/* =========================================
-   ABOUT PAGE
-========================================= */
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
 
-.about-page {
-    width: 100%;
-    background: #ffffff;
-    color: #1f2933;
-}
-
-
-/* =========================================
-   ABOUT HERO
-========================================= */
-
-.about-hero {
-    min-height: 55vh;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    text-align: center;
-
-    padding: 80px 20px;
-
-    border-bottom: 1px solid rgba(31, 41, 51, 0.15);
-}
-
-.about-hero h1 {
-    margin: 0;
-
-    font-family: "Alice", serif;
-    font-size: clamp(60px, 10vw, 120px);
-    font-weight: 400;
-
-    line-height: 1;
-
-    letter-spacing: -2px;
-
-    color: #1f2933;
-}
-
-
-/* =========================================
-   ABOUT INTRODUCTION
-========================================= */
-
-.about-introduction {
-    width: 90%;
-    max-width: 1000px;
-
-    margin: 0 auto;
-
-    padding: 100px 0;
-
-    border-bottom: 1px solid rgba(31, 41, 51, 0.15);
-}
-
-.about-introduction h2 {
-    margin: 0 0 30px;
-
-    font-family: "Alice", serif;
-    font-size: clamp(36px, 5vw, 60px);
-    font-weight: 400;
-
-    line-height: 1.1;
-
-    color: #1f2933;
-}
-
-.about-introduction p {
-    max-width: 700px;
-
-    margin: 0;
-
-    font-family: "Alice", serif;
-    font-size: 18px;
-
-    line-height: 1.8;
-
-    color: #52606d;
-}
-
-
-/* =========================================
-   ABOUT QIRAAT
-========================================= */
-
-.about-qiraat {
-    width: 90%;
-    max-width: 1000px;
-
-    margin: 0 auto;
-
-    padding: 100px 0;
-}
-
-.about-qiraat h2 {
-    margin: 0 0 30px;
-
-    font-family: "Alice", serif;
-    font-size: clamp(36px, 5vw, 60px);
-    font-weight: 400;
-
-    line-height: 1.1;
-
-    color: #1f2933;
-}
-
-.about-qiraat p {
-    max-width: 700px;
-
-    margin: 0;
-
-    font-family: "Alice", serif;
-    font-size: 18px;
-
-    line-height: 1.8;
-
-    color: #52606d;
-}
-
-
-/* =========================================
-   RESPONSIVE
-========================================= */
-
-@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 15px;
+    }
 
     .about-hero {
         min-height: 45vh;
@@ -580,252 +1275,486 @@ a {
         font-size: 16px;
         line-height: 1.7;
     }
-}
 
-/* =========================================
-   QURAN PAGE
-========================================= */
-
-.quran-page {
-    min-height: 100vh;
-
-    background: #ffffff;
-
-    color: #1f2933;
-}
-
-
-/* =========================================
-   JUZ SECTION
-========================================= */
-
-.juz-section {
-    min-height: calc(100vh - 80px);
-
-    display: flex;
-    flex-direction: column;
-
-    align-items: center;
-
-    padding: 80px 20px 120px;
-
-    overflow: hidden;
-}
-
-
-/* =========================================
-   HEADER
-========================================= */
-
-.juz-header {
-    text-align: center;
-
-    margin-bottom: 60px;
-}
-
-.juz-header p {
-    margin-bottom: 15px;
-
-    font-size: 13px;
-
-    letter-spacing: 3px;
-
-    color: #52606d;
-}
-
-.juz-header h1 {
-    margin: 0 0 15px;
-
-    font-family: "Alice", serif;
-
-    font-size: clamp(42px, 6vw, 70px);
-
-    font-weight: 400;
-
-    color: #1f2933;
-}
-
-.juz-header span {
-    font-size: 16px;
-
-    color: #52606d;
-}
-
-.juz-orbit {
-    position: relative;
-
-    width: 700px;
-    height: 700px;
-
-    max-width: 90vw;
-    max-height: 90vw;
-
-    border-radius: 50%;
-}
-
-.juz-button {
-    position: absolute;
-
-    left: 50%;
-    top: 50%;
-
-    width: 54px;
-    height: 54px;
-
-    display: flex;
-
-    align-items: center;
-    justify-content: center;
-
-    border: 1px solid #1f2933;
-
-    border-radius: 50%;
-
-    background: #ffffff;
-
-    color: #1f2933;
-
-    font-family: "Alice", serif;
-
-    font-size: 15px;
-
-    text-decoration: none;
-
-    transform:
-        translate(-50%, -50%)
-        rotate(calc(var(--i) * 12deg))
-        translateY(-315px)
-        rotate(calc(var(--i) * -12deg));
-
-    transition:
-        background 0.25s ease,
-        color 0.25s ease,
-        transform 0.25s ease;
-}
-
-.juz-button:hover {
-    background: #1f2933;
-
-    color: #ffffff;
-}
-
-.rules-center {
-    position: absolute;
-
-    left: 50%;
-    top: 50%;
-
-    width: 190px;
-    height: 190px;
-
-    transform: translate(-50%, -50%);
-
-    display: flex;
-    flex-direction: column;
-
-    align-items: center;
-    justify-content: center;
-
-    gap: 5px;
-
-    border: 1px solid #1f2933;
-
-    border-radius: 50%;
-
-    background: #1f2933;
-
-    color: #ffffff;
-
-    text-decoration: none;
-
-    font-family: "Alice", serif;
-
-    transition:
-        transform 0.3s ease,
-        background 0.3s ease;
-}
-
-.rules-center span {
-    font-size: 17px;
-}
-
-.rules-center strong {
-    font-size: 22px;
-
-    font-weight: 400;
-}
-.rules-center:hover {
-    transform: translate(-50%, -50%) scale(1.04);
-
-    background: #52606d;
-}
-
-.juz-orbit::before {
-    content: "";
-
-    position: absolute;
-
-    left: 50%;
-    top: 50%;
-
-    width: 630px;
-    height: 630px;
-
-    max-width: 90%;
-    max-height: 90%;
-
-    transform: translate(-50%, -50%);
-
-    border: 1px solid rgba(31, 41, 51, 0.12);
-
-    border-radius: 50%;
-
-    pointer-events: none;
-}
-
-@media (max-width: 768px) {
+    .juz-sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 100;
+        width: 280px;
+        box-shadow: 5px 0 20px rgba(31, 41, 51, 0.12);
+    }
+
+    .sidebar-collapsed .juz-sidebar {
+        width: 280px;
+        margin-left: -280px;
+    }
+
+    .sidebar-open {
+        position: fixed;
+        top: 95px;
+        left: 15px;
+    }
 
     .juz-section {
-        padding-top: 60px;
+        padding: 55px 15px 80px;
     }
 
     .juz-header {
         margin-bottom: 30px;
     }
 
-    .juz-orbit {
-        width: 90vw;
-        height: 90vw;
+    .juz-section {
+        --orbit-radius: 180px;
+        --pearl-size: 36px;
+        --center-size: 120px;
+        padding: 50px 15px 70px;
     }
 
-    .juz-button {
-        width: 42px;
-        height: 42px;
+    .juz-orbit-viewport {
+        height: 500px;
+    }
 
+    .juz-header h1 {
+        font-size: 36px;
+    }
+
+    .pearl-number {
         font-size: 12px;
-
-        transform:
-            translate(-50%, -50%)
-            rotate(calc(var(--i) * 12deg))
-            translateY(-40vw)
-            rotate(calc(var(--i) * -12deg));
     }
 
-    .rules-center {
-        width: 130px;
-        height: 130px;
+    .rules-center-content span {
+        font-size: 11px;
     }
 
-    .rules-center span {
-        font-size: 13px;
+    .rules-center-content .center-symbol {
+        font-size: 15px;
     }
 
-    .rules-center strong {
-        font-size: 17px;
+    .orbit-legend {
+        gap: 14px;
+        font-size: 11px;
+    }
+}
+
+/* =========================================
+   JUZ PAGE & CRITICAL RULES
+========================================= */
+.juz-page {
+    width: 100%;
+    min-height: calc(100vh - 160px);
+    background: #fafaf7;
+    color: #1f2933;
+    padding: 30px 20px 80px;
+}
+
+.juz-container {
+    width: 90%;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+/* Juz Top Navigation Bar */
+.juz-top-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 0 24px;
+    border-bottom: 1px solid rgba(31, 41, 51, 0.12);
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.juz-back-link {
+    font-size: 14px;
+    font-weight: 600;
+    color: #52606d;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: color 0.2s ease;
+}
+
+.juz-back-link:hover {
+    color: #1f2933;
+}
+
+.juz-pagination {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.juz-nav-btn {
+    padding: 6px 14px;
+    border: 1px solid rgba(31, 41, 51, 0.2);
+    border-radius: 6px;
+    font-size: 13px;
+    background: #ffffff;
+    color: #1f2933;
+    transition: all 0.2s ease;
+}
+
+.juz-nav-btn:hover {
+    background: #1f2933;
+    color: #ffffff;
+    border-color: #1f2933;
+}
+
+.juz-current-pill {
+    padding: 6px 16px;
+    background: #1f2933;
+    color: #ffffff;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Juz Header Banner */
+.juz-hero-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.juz-eyebrow {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #7b8794;
+    margin-bottom: 12px;
+}
+
+.juz-hero-header h1 {
+    font-family: "Alice", serif;
+    font-size: clamp(38px, 6vw, 64px);
+    font-weight: 400;
+    line-height: 1.1;
+    margin: 0 0 16px;
+    color: #1f2933;
+}
+
+.juz-subtitle {
+    font-size: 16px;
+    color: #52606d;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Rules List & Card */
+.rules-list {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.rule-card {
+    background: #ffffff;
+    border: 1px solid rgba(31, 41, 51, 0.15);
+    border-radius: 12px;
+    padding: 32px;
+    box-shadow: 0 4px 16px rgba(31, 41, 51, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.rule-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(31, 41, 51, 0.08);
+}
+
+.rule-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgba(31, 41, 51, 0.1);
+}
+
+.rule-surah-tag {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.surah-badge {
+    font-size: 15px;
+    font-weight: 700;
+    color: #1f2933;
+}
+
+.verse-key-badge {
+    background: #f0f4f8;
+    color: #334e68;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.rule-category-badge {
+    background: #1f2933;
+    color: #ffffff;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* Ayah Display Box */
+.rule-ayah-box {
+    background: #fbf9f4;
+    border: 1px solid #ebdccb;
+    border-radius: 10px;
+    padding: 24px 28px;
+    margin-bottom: 24px;
+    position: relative;
+}
+
+.ayah-box-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px dashed rgba(31, 41, 51, 0.12);
+}
+
+.ayah-box-label span:first-child {
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #8c7355;
+}
+
+.focus-word-indicator {
+    font-size: 13px;
+    color: #52606d;
+}
+
+.focus-word-indicator strong {
+    font-family: "Amiri", "Traditional Arabic", serif;
+    font-size: 17px;
+    color: #92400e;
+    background: #fef3c7;
+    padding: 2px 8px;
+    border-radius: 4px;
+    border: 1px solid #fde68a;
+    margin-left: 6px;
+}
+
+.ayah-arabic-text {
+    font-family: "Amiri", "Traditional Arabic", serif;
+    font-size: 28px;
+    line-height: 2.3;
+    text-align: right;
+    color: #1f2933;
+    margin: 0;
+    word-spacing: 4px;
+}
+
+.affected-word-mark {
+    background: #fde68a;
+    color: #78350f;
+    padding: 2px 8px;
+    border-radius: 6px;
+    border-bottom: 3px solid #d97706;
+    font-weight: bold;
+    box-shadow: 0 1px 3px rgba(217, 119, 6, 0.2);
+    display: inline-block;
+}
+
+.verse-end-symbol {
+    font-family: "Amiri", serif;
+    font-size: 22px;
+    color: #8c7355;
+    margin-right: 8px;
+}
+
+.ayah-fallback-box {
+    text-align: center;
+    padding: 16px 0;
+}
+
+.ayah-placeholder-text {
+    font-size: 16px;
+    font-weight: 600;
+    color: #52606d;
+}
+
+.ayah-load-hint {
+    font-size: 12px;
+    color: #8c7355;
+    margin-top: 6px;
+}
+
+/* Skeleton loader */
+.ayah-loading-skeleton {
+    padding: 16px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.skeleton-line {
+    height: 22px;
+    background: #ebdccb;
+    border-radius: 4px;
+    width: 100%;
+}
+
+.skeleton-line.short {
+    width: 65%;
+    margin-left: auto;
+}
+
+.shimmer {
+    background: linear-gradient(90deg, #ebdccb 25%, #f5eee5 50%, #ebdccb 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* Rule Details & Explanations */
+.rule-body {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.rule-title {
+    font-family: "Alice", serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: #1f2933;
+    margin: 0;
+}
+
+.rule-explanation p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #334e68;
+    margin: 0;
+}
+
+.rule-recitation-note {
+    background: #f0f4f8;
+    border-left: 4px solid #1f2933;
+    padding: 14px 18px;
+    border-radius: 0 6px 6px 0;
+    margin-top: 6px;
+}
+
+.rule-recitation-note .note-label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #1f2933;
+    margin-bottom: 4px;
+}
+
+.rule-recitation-note p {
+    margin: 0;
+    font-size: 14px;
+    color: #486581;
+    line-height: 1.6;
+}
+
+/* Empty Rules State */
+.empty-rules-card {
+    background: #ffffff;
+    border: 1px dashed rgba(31, 41, 51, 0.2);
+    border-radius: 12px;
+    padding: 60px 30px;
+    text-align: center;
+    max-width: 600px;
+    margin: 40px auto;
+}
+
+.empty-rules-icon {
+    font-size: 32px;
+    color: #8c7355;
+    margin-bottom: 16px;
+}
+
+.empty-rules-card h3 {
+    font-family: "Alice", serif;
+    font-size: 24px;
+    margin-bottom: 12px;
+    color: #1f2933;
+}
+
+.empty-rules-card p {
+    color: #52606d;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.empty-rules-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    font-size: 14px;
+    color: #52606d;
+}
+
+.juz-chip-link {
+    padding: 6px 14px;
+    border: 1px solid #1f2933;
+    border-radius: 20px;
+    font-size: 13px;
+    color: #1f2933;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.juz-chip-link:hover {
+    background: #1f2933;
+    color: #ffffff;
+}
+
+/* Mobile Responsive Adjustments */
+@media (max-width: 768px) {
+    .juz-page {
+        padding: 20px 15px 60px;
     }
 
-    .juz-orbit::before {
-        width: 80vw;
-        height: 80vw;
+    .juz-top-nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .rule-card {
+        padding: 20px;
+    }
+
+    .rule-ayah-box {
+        padding: 16px;
+    }
+
+    .ayah-arabic-text {
+        font-size: 22px;
+        line-height: 2.1;
     }
 }

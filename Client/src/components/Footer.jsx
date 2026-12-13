@@ -5,7 +5,7 @@ function Footer() {
             <div className="footer-container">
 
                 <p>
-                    The Scattered Pearls &copy; 2024. All rights reserved.
+                    The Scattered Pearls &copy; 2026. All rights reserved.
                 </p>
 
                 <p>

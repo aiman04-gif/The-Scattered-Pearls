@@ -1,16 +1,18 @@
+import { Link } from "react-router-dom";
+
 function Navbar() {
     return (
         <nav className="navbar">
             <div className="navbar-container">
 
-                <a href="/" className="logo">
+                <Link to="/" className="logo">
                     The Scattered Pearls
-                </a>
+                </Link>
 
                 <div className="nav-links">
-                    <a href="/">Home</a>
-                    <a href="/quran">Quran</a>
-                    <a href="/about">About</a>
+                    <Link to="/">Home</Link>
+                    <Link to="/quran">Quran</Link>
+                    <Link to="/about">About</Link>
                 </div>
 
             </div>

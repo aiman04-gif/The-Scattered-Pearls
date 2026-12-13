@@ -1,0 +1,58 @@
+
+{
+  "1": [
+    {
+      "juz": 1,
+      "surahNumber": 2,
+      "surahName": "Al-Baqarah",
+      "verseKey": "2:1",
+      "affectedWord": "الٓمٓ",
+      "ruleTitle": "Mad e Lazim Harfi",
+      "explanation": "6 counts لٓ + Idhghaam e Shafawi + 6 counts مٓ"
+    },
+    {
+      "juz": 1,
+      "surahNumber": 2,
+      "surahName": "Al-Baqarah",
+      "verseKey": "2:2",
+      "affectedWord": " ۛلَا رَيْبَ ۛ فِيهِ ۛ",
+      "ruleTitle": "Muaanqah",
+      "explanation": "Stop at any one of two. Or Dont stop at any of two."
+    },
+    {
+      "juz": 1,
+      "surahNumber": 2,
+      "surahName": "Al-Baqarah",
+      "verseKey": "2:36",
+      "affectedWord": "لِبَعْضٍ عَدُوٌّ ۖ وَلَكُمْ",
+      "ruleTitle": "Two Waws when stopping",
+      "explanation": "While stopping, the tanween changes into a sakin waw, creating two waws."
+    }
+  ],
+  "2": [
+    {
+      "juz": 2,
+      "surahNumber": 2,
+      "surahName": "Al-Baqarah",
+      "verseKey": "2:238",
+      "ruleCategory": "Alif Sagheerah",
+      "affectedWord": null,
+      "ruleTitle": "Position of Alif Sagheerah",
+      "explanation": "Pay attention to the position of Alif Sagheerah in both words.",
+      "recordingNote": "The first is recited differently from the second."
+    }
+  ],
+  "12": [
+    {
+      "juz": 12,
+      "surahNumber": 11,
+      "surahName": "Hud",
+      "verseKey": "11:41",
+      "ruleCategory": "Imalah (الإمالة)",
+      "affectedWord": "مَجْر۪ىٰهَا",
+      "ruleTitle": "Imalah in Surah Hud",
+      "explanation": "The PDF describes a soft tilt in the vowel, rather than a full 'aa' sound or a pure 'ee' sound.",
+      "recordingNote": "Follow the Imalah pronunciation described in the PDF."
+    }
+  ]
+}
